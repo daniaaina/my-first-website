@@ -16,3 +16,7 @@ else if (mark >= 50) {
 else {
     console.log(studentName + " failed");
 }
+
+function showMessage() {
+    alert("Hello! Welcome to my website.");
+}
