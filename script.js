@@ -20,3 +20,5 @@ else {
 function showMessage() {
     alert("Hello! Welcome to my website.");
 }
+
+// Testing git pull from GitHub
